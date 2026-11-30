@@ -30,6 +30,34 @@ Kubernetes:: 2024 年 8 月 7 日，對發現和管理 Kubernetes 叢集的支�
 ====
 
 
+[[27-november-2026]]
+== 2026 年 11 月 27 日
+
+
+
+[[workload-factory]]
+=== Workload Factory
+
+
+
+==== Google Cloud NetApp Volumes 功能增強
+
+這些改進支援建立 Volume。
+
+
+
+===== 在 Flex Unified 儲存資源池上建立 Volume
+
+您可以從 Volumes Explorer 在 Ready Flex Unified ONTAP 儲存資源池中建立 Volume。這讓您無需使用 ONTAP CLI 或 REST API 即可設定儲存設備。
+
+選擇檔案存取或區塊存取。如果儲存資源池啟用了大型 Volume，則區塊存取不可用。
+
+即使您離開此頁面， Volume 建立仍會繼續。如果建立失敗，故障將顯示在 Tracker 中。
+
+link:https://docs.netapp.com/us-en/data-services-workloads/gcnv/create-volume.html["學習如何建立 Volume"]
+
+
+
 [[26-november-2026]]
 == 2026 年 11 月 26 日
 
