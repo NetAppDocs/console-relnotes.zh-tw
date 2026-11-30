@@ -244,7 +244,7 @@ link:https://docs.netapp.com/us-en/data-services-workloads/gcnv/view-storage-poo
 ** *選擇來源 Volume 時可查看更多詳細資訊*：Volume 清單現在顯示 Volume 類型、Volume 樣式、SnapLock 類型、現有保護和保護健全狀況。「現有保護」欄位更寬，因此您可以查看所有保護指標（快照、複寫和備份）。
 
 
-* *支援保護託管在 Azure 中國區域的 Volume*：您現在可以將 ONTAP Volume 備份到 Azure 中國（世紀互聯）的 Azure Blob 儲存設備。此支援適用於 Cloud Volumes ONTAP 和內部部署 ONTAP 系統。商業 Azure 和 Azure 政府區域保持不變。
+* *支援保護託管在 Azure China North 3 區域的磁碟區*：您現在可以將 ONTAP 磁碟區備份到 Azure China North 3 區域（21Vianet）的 Azure Blob 儲存設備。此支援適用於 Cloud Volumes ONTAP 和內部部署 ONTAP 系統。商業 Azure 和 Azure Government 區域保持不變。
 
 
 有關保護 ONTAP Volumes 工作負載的詳細資訊，請參閱 https://docs.netapp.com/us-en/data-services-backup-recovery/prev-ontap-protect-overview.html["了解使用 NetApp Backup and Recovery 的 ONTAP Volume 保護"^]。
@@ -1430,50 +1430,4 @@ Cloud Volumes ONTAP 現已支援在 Azure Government Secret 和 Top Secret 區�
 * https://azure.microsoft.com/en-us/blog/azure-government-top-secret-now-generally-available-for-us-national-security-missions/["美國政府任務雲"^]
 * https://azure.microsoft.com/en-us/explore/global-infrastructure/government/national-security["Azure 政府機密"^]
 * https://azure.microsoft.com/en-us/blog/azure-government-top-secret-now-generally-available-for-us-national-security-missions["Azure Government Top Secret"^]
-
-
-
-
-[[01-september-2026]]
-== 2026年9月1日
-
-
-
-[[storagegrid]]
-=== StorageGRID
-
-
-
-==== 支援 StorageGRID 12.1
-
-您現在可以從 NetApp Console 管理您的 StorageGRID 12.1 系統。
-
-https://docs.netapp.com/us-en/storage-management-storagegrid/task-administer-storagegrid.html["了解如何使用 NetApp Console 中的進階檢視來管理 StorageGRID"]。
-
-
-
-[[31-august-2026]]
-== 2026年8月31日
-
-
-
-[[disaster-recovery]]
-=== 災難復原
-
-
-
-==== 改進的 SnapMirror 快照管理
-
-您現在可以使用最新的快照觸發容錯移轉，這是在不建立新快照時的首選方法。
-
-選擇特定快照基準時，SnapMirror 傳輸快照預設會隱藏。這是因為傳輸快照可能會在容錯移轉過程中被刪除，導致容錯移轉後因出現「找不到共同快照」錯誤而無法重新保護工作負載。您仍然可以使用這些快照，但需要完成額外的確認提示以確認此風險。
-
-如需詳細資訊，請參閱 link:https://docs.netapp.com/us-en/data-services-disaster-recovery/use/failover.html["故障轉移到遠端站台"^]。
-
-
-
-==== 其他改進
-
-* 已進行小幅改進，以提高測試容錯移轉工作流程的恢復能力。
-* 新增指令碼時出現的驗證錯誤已修復。
 
