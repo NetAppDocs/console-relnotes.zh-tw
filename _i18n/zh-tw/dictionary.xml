@@ -699,4 +699,11 @@
   <block id="168ef99913caccd5df9ddbfce408f0b5" category="paragraph">即使您離開此頁面， Volume 建立仍會繼續。如果建立失敗，故障將顯示在 Tracker 中。</block>
   <block id="12a1786882105e20526753ae3c176f5b" category="paragraph"><block ref="12a1786882105e20526753ae3c176f5b" category="inline-link-macro-rx"></block></block>
   <block id="c0fdb6f406322afcc6afc64d24f54e27" category="section-title">2026 年 11 月 27 日</block>
+  <block id="76e7114bbd4bbbfa4dcbb7eb3c070297" category="doc">支援 Google Cloud 資料邊界</block>
+  <block id="a3306500236d8c4b87be6f2ae7785cf8" category="paragraph">現在，您可以在受 Assured Workloads 控制套件治理的 Google Cloud 專案中部署 Cloud Volumes ONTAP。Cloud Volumes ONTAP 工作負載隨後會在與您組織套用於其他 Google Cloud 工作負載相同的資料駐留和存取控制內運作。</block>
+  <block id="34c4b27807bf06ad195899472dcd9dea" category="paragraph">Cloud Volumes ONTAP 目前支援歐盟資料邊界控制套件。</block>
+  <block id="3cceaca2968cc6e89cf5ca127089fa5c" category="paragraph">支援資料邊界不會引入新的 Cloud Volumes ONTAP 授權或功能費用。您的 Cloud Volumes ONTAP 授權和 Google Cloud 基礎架構費用仍然適用。Google 單獨管理 Assured Workloads 的授權和支援條款。</block>
+  <block id="1de74b7685e7aad23258e625cc681a0d" category="inline-link-macro">使用 Google Cloud 資料邊界設定 Cloud Volumes ONTAP</block>
+  <block id="b6b2402d997efaac3060807bba3af979" category="paragraph">如需詳細資訊，請參閱 <block ref="1f2f33fb24c0e296fb8e52684f3b238e" category="inline-link-macro-rx"></block>。</block>
+  <block id="90ceac0af0bf2412e854b9a7e499c868" category="section-title">2026 年 11 月 30 日</block>
 </blocks>
