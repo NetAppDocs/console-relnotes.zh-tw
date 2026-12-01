@@ -134,14 +134,6 @@
   <block id="c85cd7cc7711f70f8bc51d35495063e2" category="section-title">Oracle 資料庫工作負載增強</block>
   <block id="76665439cf119912213e2021a654bd03" category="inline-link">了解如何使用 NetApp Backup and Recovery 保護 Oracle 資料庫工作負載</block>
   <block id="883ef32320e466646eafa77fe6544695" category="paragraph">有關保護 Oracle Database 工作負載的詳細資訊，請參閱<block ref="ceba14b704f10c1caedce91a9e3962ca" category="inline-link-rx"></block>。</block>
-  <block id="9775ec01b640ec37d790fc80fcd304fa" category="doc">Azure Secret 和 Top Secret 區域中的 Cloud Volumes ONTAP 支援（私有預覽版）</block>
-  <block id="71220dfc0ef52806d7063323e20a8d01" category="paragraph">Cloud Volumes ONTAP 現已支援在 Azure Government Secret 和 Top Secret 區域中部署，目前為私人預覽版。此功能將 Cloud Volumes ONTAP 擴展到 Microsoft 的機密 Azure 環境，使政府和國防客戶能夠使用 ONTAP 進行資料管理員、保護和災難恢復，以支援國家安全性工作負載。請聯絡您的 NetApp 客戶團隊以參與。</block>
-  <block id="9a4d5529d16b869118217275b6da762d" category="paragraph">如需相關資訊，請參閱 Azure 文件：</block>
-  <block id="985c02ef44894c5b9eb81c7ef41befb6" category="inline-link">Azure 政府機密</block>
-  <block id="97003784d2f5493688983ca3efa74e68" category="list-text"><block ref="97003784d2f5493688983ca3efa74e68" category="inline-link-rx"></block></block>
-  <block id="68e1f1aba2e1561ee3226c9bcfef5ee1" category="inline-link">Azure Government Top Secret</block>
-  <block id="3a487e075186bbd01e8a952b88b55326" category="list-text"><block ref="3a487e075186bbd01e8a952b88b55326" category="inline-link-rx"></block></block>
-  <block id="5e6b403f3ce4af919738fd94fe35d2d0" category="section-title">2026 年 9 月 2 日</block>
   <block id="6b0c5ff3fb3e79b447864ea93e74e781" category="doc">虛擬機器棄用通知</block>
   <block id="84de9715d135be833103283dc9df0296" category="section-title">2026年9月14日</block>
   <block id="e4c84482ee4555ae482d96b91322224c" category="doc">一般改善</block>
@@ -237,8 +229,6 @@
   <block id="ffc6d9152a780992794d0684b51c6723" category="section-title">私有模式 4.10.0 支援 Red Hat Enterprise Linux (RHEL) 9.6</block>
   <block id="e8df4a2f18a880c577818fb8618fed77" category="inline-link-macro">了解私有模式的主機需求</block>
   <block id="a40f09cfdf03cc6659d4d7e08024fda0" category="paragraph">現在可以在 Red Hat Enterprise Linux（RHEL）9.6 上安裝和執行私有模式，為使用者提供最新的支援作業系統，以增強安全性和效能。<block ref="0ce7e93392d1f71f6b7bb5b508ff4113" category="inline-link-macro-rx"></block></block>
-  <block id="2c35e19e5a880895a1f3f6748fe75e56" category="inline-link">美國政府任務雲</block>
-  <block id="28426dd827c38f71cac9fa79f418b6f0" category="list-text"><block ref="28426dd827c38f71cac9fa79f418b6f0" category="inline-link-rx"></block></block>
   <block id="74bc5d714652a3ae18c64ee93e4ba085" category="section-title">2026 年 9 月 30 日</block>
   <block id="935253a377b19143ee00ca184dec844f" category="paragraph">在此版本中，ONTAP Volumes 工作負載引入了以下預覽增強功能：</block>
   <block id="cd4f576093d5ac341dfcb0aaa95386df" category="list-text">*取消 Volume 還原作業*：現在可以從作業監控頁面取消後續的 ONTAP Volume 還原作業，更容易管理長時間運作或運作緩慢的作業。</block>
@@ -706,4 +696,21 @@
   <block id="1de74b7685e7aad23258e625cc681a0d" category="inline-link-macro">使用 Google Cloud 資料邊界設定 Cloud Volumes ONTAP</block>
   <block id="b6b2402d997efaac3060807bba3af979" category="paragraph">如需詳細資訊，請參閱 <block ref="1f2f33fb24c0e296fb8e52684f3b238e" category="inline-link-macro-rx"></block>。</block>
   <block id="90ceac0af0bf2412e854b9a7e499c868" category="section-title">2026 年 11 月 30 日</block>
+  <block id="67ca9a0fbdb1bf4175c95f742faa5f47" category="doc">NetApp Console 本地部署 GA 版本支援</block>
+  <block id="098339c27d0be5b3f8fd9993cd80e708" category="paragraph">在此版本中，NetApp Backup and Recovery 現已支援適用於所有工作負載的 NetApp Console 本機部署 GA 版本。NetApp Console 本機部署是 NetApp Console 的獨立式部署，您可以將其安裝在自己的基礎架構上。GA 版本帶來了以下新功能：</block>
+  <block id="b91f291cb8c976137f88609b9cc73450" category="list-text">*Amazon S3 作為備份目標*：您現在可以將內部部署的 ONTAP Volume（包括 FlexGroup Volume）備份到 Amazon S3，並從這些備份中還原。您可以建立新的儲存桶或使用現有的儲存桶，並使用 DataLock 來保護備份免遭刪除與修改。</block>
+  <block id="144e2fcf20ec794a4782201b99ebe190" category="list-text">*Azure Blob 儲存設備作為備份目標*：現在您可以將內部部署 ONTAP Volume（包括 FlexGroup Volume）備份到 Azure Blob 儲存設備，並從這些備份還原。您可以建立新的儲存設備帳戶，或使用現有帳戶。</block>
+  <block id="434903ff47fd7731f2f6f83c72de31b6" category="list-text">*S3 相容物件儲存作為備份目標*：除了 StorageGRID 和 ONTAP S3 之外，您現在還可以將內部部署 ONTAP Volume 備份到第三方 S3 相容物件儲存，例如 Wasabi 或 MinIO。S3 相容物件儲存不支援 DataLock、歸檔與 MetroCluster 組態。</block>
+  <block id="793163208af6ed49102342cc707d204d" category="list-text">*StorageGRID 歸檔至 AWS 或 Azure*：您現在可以將較舊的 StorageGRID 備份分層至 Amazon S3 （S3 Glacier 或 S3 Glacier Deep Archive）或 Azure Blob 儲存設備，以實現低成本的長期保留。</block>
+  <block id="a2d6553cbd29fbce765f60dd1752c33f" category="list-text">*AWS PrivateLink 支援*：現在您可以透過 VPC 中的私有 S3 介面端點，而非公有 S3 端點，將備份流量傳送到 Amazon S3。</block>
+  <block id="35b5807bec4382aaf4dbf481f0f91b54" category="list-text">*Azure Private Link 支援*：NetApp Backup and Recovery 現在可以為您選擇的子網路中的儲存設備帳戶建立 Azure 專用端點，以便備份流量保留在您的專用網路上。</block>
+  <block id="1226814803f16fd6fa267c1b385b3e70" category="list-text">*Proxy 支援*：NetApp Backup and Recovery 現在可以透過您在 NetApp Console 本機部署中設定的 Proxy 傳送雲端流量。支援需要登入或無需登入的明確 Proxy，以及使用您的 CA 憑證檢查 TLS 流量的明確 Proxy。不支援透明 Proxy。</block>
+  <block id="1f6abd17810c5eb72945cc33eeb38a8b" category="list-text">*ONTAP NFS Volume 上的索引目錄*：現在，您可以將 ONTAP Volumes Search &amp; Restore 所使用的索引目錄儲存在您選擇的 ONTAP NFS Volume 上，而不是儲存在 NetApp Console 本機部署叢集的本機儲存設備上。</block>
+  <block id="1fb13f11d46975ea7eb501507d354153" category="paragraph">在 NetApp Console 本機部署中，不支援將 Google Cloud Storage 作為備份目標。</block>
+  <block id="559d912b44ff1cafa5bcdee1d3a05238" category="inline-link">NetApp Console 本機部署文件</block>
+  <block id="5ee6a785963193c89bfa43f16cf1e165" category="paragraph">有關 NetApp Console 本地部署的詳細資訊，請參閱<block ref="e835725378f44b4c4e32afb093ffbc5e" category="inline-link-rx"></block>。</block>
+  <block id="7d044ca02faad5d4a4e7a3b6689c21d9" category="section-title">Kubernetes 工作負載增強</block>
+  <block id="a2b9ddf2f00935d4a0fcd2a956396492" category="paragraph">在此版本中，NetApp Backup and Recovery 針對 Kubernetes 工作負載引進了下列增強功能：</block>
+  <block id="e969e03f44a9ab7c8313029a3a6f165d" category="list-text">*正式版支援隔離資源*：如果在 NetApp Console 本機部署中執行 NetApp Backup and Recovery，您可以發現、保護和還原隔離的 Kubernetes 資源。此功能已結束預覽階段，現已於此版本正式提供。</block>
+  <block id="ec6d9e81bff17ab38a80d5f456223f4a" category="section-title">2026 年 12 月 01 日</block>
 </blocks>
