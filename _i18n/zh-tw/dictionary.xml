@@ -713,4 +713,10 @@
   <block id="a2b9ddf2f00935d4a0fcd2a956396492" category="paragraph">在此版本中，NetApp Backup and Recovery 針對 Kubernetes 工作負載引進了下列增強功能：</block>
   <block id="e969e03f44a9ab7c8313029a3a6f165d" category="list-text">*正式版支援隔離資源*：如果在 NetApp Console 本機部署中執行 NetApp Backup and Recovery，您可以發現、保護和還原隔離的 Kubernetes 資源。此功能已結束預覽階段，現已於此版本正式提供。</block>
   <block id="ec6d9e81bff17ab38a80d5f456223f4a" category="section-title">2026 年 12 月 01 日</block>
+  <block id="eee7a138fe486c746b8a9421d0174abe" category="doc">NetApp Console 本地支援</block>
+  <block id="adf610fb78d8199f9d7378a45430b055" category="paragraph">NetApp Disaster Recovery 現在受 NetApp Console local 支援。NetApp Console local 運作於您自己的基礎架構中，因此您的團隊可以控制部署、連線和日常營運。</block>
+  <block id="a08e1772db6b0ffd119a11de453463ad" category="paragraph">使用 NetApp Console local，您可以執行內部部署到內部部署的災難恢復，而無需部署 Console 代理程式。</block>
+  <block id="1576c230e975b1cc84b8464d8c0285f2" category="inline-link-macro">本機安裝 NetApp Console</block>
+  <block id="8046030f8008aef6c34bd885054082ba" category="inline-link-macro">了解災難恢復</block>
+  <block id="fa00def292d72c31ad27b5430afafb25" category="paragraph">若要開始使用 NetApp Console 本機，請參閱 <block ref="7126962adebc2485c9fcbb16419c1980" category="inline-link-macro-rx"></block>。如需災難恢復的特定需求，請參閱 <block ref="1948f81ffde2193cd3cf139909674067" category="inline-link-macro-rx"></block>。</block>
 </blocks>
