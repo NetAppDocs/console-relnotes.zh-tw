@@ -719,4 +719,6 @@
   <block id="1576c230e975b1cc84b8464d8c0285f2" category="inline-link-macro">本機安裝 NetApp Console</block>
   <block id="8046030f8008aef6c34bd885054082ba" category="inline-link-macro">了解災難恢復</block>
   <block id="fa00def292d72c31ad27b5430afafb25" category="paragraph">若要開始使用 NetApp Console 本機，請參閱 <block ref="7126962adebc2485c9fcbb16419c1980" category="inline-link-macro-rx"></block>。如需災難恢復的特定需求，請參閱 <block ref="1948f81ffde2193cd3cf139909674067" category="inline-link-macro-rx"></block>。</block>
+  <block id="6efa7b3ad8bbc6a0362640d01cfb3814" category="section-title">在正式發布（GA）中支援的 Oracle Database 工作負載</block>
+  <block id="ebd7b30fbab3e0b5517e4b9cd560d861" category="paragraph">Oracle Database 工作負載支援不再處於預覽狀態，現在已在 NetApp Backup and Recovery 中正式推出（GA）。</block>
 </blocks>
