@@ -1,6 +1,51 @@
-= Google Cloud NetApp Volumes 功能增強
+= Amazon FSx for NetApp ONTAP 增強功能
 :allow-uri-read: 
 
+
+
+
+[[amazon-fsx-for-netapp-ontap-enhancements]]
+=== Amazon FSx for NetApp ONTAP 增強功能
+
+
+
+==== 精心設計的儀表板增強功能
+
+Workload Factory 現在在架構完善的儀表板中包含以下增強功能。
+
+
+
+===== 針對架構完善的分析中 SAP HANA 工作負載的新建議
+
+Workload Factory 現在將以下 SAP HANA 設定納入 FSx for ONTAP 檔案系統的架構完善分析中：
+
+* *SAP HANA 的勒索軟體保護*：建議停用 SAP HANA 資料和日誌 Volume 上的 NetApp AI 自主勒索軟體保護 (ARP/AI)，並使用 SnapCenter 防篡改 Snapshot 快照技術對其進行保護。
+* *單一可用區部署*：建議將 SAP HANA 資料和日誌 Volume 放置在單一可用區檔案系統上。
+* *SAP HANA 專用儲存設備虛擬機器*：建議使用專用於 SAP HANA 的儲存設備虛擬機器。
+* *資料和日誌 Volume 使用分隔的儲存設備虛擬機器*：建議使用分隔的儲存設備虛擬機器來提供 SAP HANA 資料和日誌 Volume。
+* *專用 Volume*：建議使用分隔的 SAP HANA 資料、日誌和共享的 Volume。
+* *Volume 樣式*：建議針對 SAP HANA 資料、日誌和共享的 Volume 使用 FlexVol Volume。
+* *NFS TCP 最大傳輸大小*：建議將提供 SAP HANA 服務的儲存設備 VM 上的 NFS TCP 最大傳輸大小設定為 262144。
+* *子網路放置*：建議將執行 SAP HANA 的 EC2 執行個體部署在與儲存 SAP HANA Volume 的檔案系統相同的子網路中。
+* *應用程式一致性快照*：建議使用適用於 SAP HANA 的 SnapCenter 外掛或 SAP HANA 資料快照來保護 SAP HANA 資料 Volume。
+* *冷資料分層*：建議對 SAP HANA 資料、日誌和共享的 Volume 採用「無」分層原則，以便作用中資料庫資料保留在高效能儲存設備上。
+
+
+
+
+===== 針對架構完善的分析中 Kubernetes 工作負載的新建議
+
+Workload Factory 現在在針對 FSx for ONTAP 檔案系統的架構完善分析中，包含下列 Kubernetes 設定：
+
+* *Snapshot 快照技術過期*：建議刪除 Kubernetes 中的 VolumeSnapshot，以便 Kubernetes 和儲存設備保持同步。
+* *非作用中 NAS Volume* 和 *非作用中區塊裝置*：建議將資料封存至容量資源池分層，或移除 Kubernetes 中的持續性 Volume。
+* *將 Trident 用於 Kubernetes 持續性 Volume*：建議使用 NetApp Trident 配置 Kubernetes 持續性 Volume，以便 Kubernetes 管理完整的 Volume 生命週期。
+* *Trident 配置模型*：建議對大規模 Kubernetes 環境使用 Trident NAS Economy 配置。
+* *Volume 數量*：建議在檔案系統達到 Volume 限制之前減少其上的 Volume 數量，以便 Kubernetes 在達到限制後可以建立新的持久性 Volume。
+* *Volume 容量餘裕*：對於支援 Kubernetes 永續 Volume 的 Volume，建議擴充永續 Volume 宣告或使用 Trident _Autogrow 原則_，而不是調整 Volume 大小。80% 的臨界值保持不變。
+
+
+link:https://docs.netapp.com/us-en/data-services-workloads/fsx-storage/configuration-analysis.html["了解更多關於您的 FSx for ONTAP 檔案系統的最佳實務做法建議。"]=== Google Cloud NetApp Volumes 功能增強
 
 
 
