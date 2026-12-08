@@ -709,7 +709,6 @@
   <block id="5ee6a785963193c89bfa43f16cf1e165" category="paragraph">有關 NetApp Console 本地部署的詳細資訊，請參閱<block ref="e835725378f44b4c4e32afb093ffbc5e" category="inline-link-rx"></block>。</block>
   <block id="7d044ca02faad5d4a4e7a3b6689c21d9" category="section-title">Kubernetes 工作負載增強</block>
   <block id="a2b9ddf2f00935d4a0fcd2a956396492" category="paragraph">在此版本中，NetApp Backup and Recovery 針對 Kubernetes 工作負載引進了下列增強功能：</block>
-  <block id="e969e03f44a9ab7c8313029a3a6f165d" category="list-text">*正式版支援隔離資源*：如果在 NetApp Console 本機部署中執行 NetApp Backup and Recovery，您可以發現、保護和還原隔離的 Kubernetes 資源。此功能已結束預覽階段，現已於此版本正式提供。</block>
   <block id="ec6d9e81bff17ab38a80d5f456223f4a" category="section-title">2026 年 12 月 01 日</block>
   <block id="eee7a138fe486c746b8a9421d0174abe" category="doc">NetApp Console 本地支援</block>
   <block id="adf610fb78d8199f9d7378a45430b055" category="paragraph">NetApp Disaster Recovery 現在受 NetApp Console local 支援。NetApp Console local 運作於您自己的基礎架構中，因此您的團隊可以控制部署、連線和日常營運。</block>
@@ -791,4 +790,5 @@
   <block id="b6567779c58d90201dc4a27329076160" category="paragraph">現在，您可以透過在 Workload Factory 中指派快照原則或 Clone Volume 來保護您的 OCI NSS Volume。</block>
   <block id="5ac0b1132a792ee94b033cc2f5c98668" category="list-text">*Volume Clone*：Clone 一個 Volume 以建立其讀寫複本來進行測試，而不讓使用者存取正式作業資料。</block>
   <block id="4bc34b7a81efe4e4b845c865648ac72a" category="list-text">*Clone 分割*：當您希望 Clone 成為獨立的 Volume 時，請將 Clone 的 Volume 從其父 Volume 中分割出來。</block>
+  <block id="b2657a761f8e49e76ff5e50e521838dc" category="list-text">*正式版支援隔離資源*：如果您在 NetApp Console 本機部署中執行 NetApp Backup and Recovery，則可以發現、保護和還原隔離的 Kubernetes 資源。此功能已結束預覽階段，現已於此版本正式提供。</block>
 </blocks>
