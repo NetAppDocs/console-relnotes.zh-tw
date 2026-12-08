@@ -745,25 +745,11 @@
   <block id="e98a8e79880e76af427cb5e2c419d610" category="paragraph"><block ref="e98a8e79880e76af427cb5e2c419d610" category="inline-link-macro-rx"></block></block>
   <block id="c0958d8c2ff7443c8127be9e654b5f79" category="paragraph">您可以從 Volumes Explorer 在 Ready Flex Unified ONTAP 儲存資源池中建立 Volume，以設定儲存設備，而無需使用 ONTAP CLI 或 REST API。</block>
   <block id="2f41aecc905e88918d51891cf66c73ca" category="paragraph">OCI NetApp 儲存服務提供以下增強功能。</block>
-  <block id="c6878699c99ea623e1ac0c9f1cccccb1" category="section-title">為 OCI NSS 儲存資源池建立儲存 VM</block>
-  <block id="b5a2ba70fec927d41da504c1a1b94fa2" category="paragraph">現在，您可以從 Workload Factory 的資源頁面為 OCI NSS 儲存資源池建立儲存 VM。輸入名稱、<block ref="6173aa5206484b5224450952747c7148" prefix=" " category="inline-code"></block> 使用者的密碼和根 Volume 安全樣式，也可以選擇新增標籤。如果 Workload Factory 為儲存資源池建立了唯讀 ONTAP 使用者，它也會為新的儲存 VM 建立唯讀使用者。此工作需要具有「建立和刪除」權限原則的憑證。</block>
   <block id="a3d1ff8e9999762318268d1b4ba0b429" category="inline-link-macro">了解如何建立儲存設備 VM</block>
   <block id="0f23cadd4af19069d7687918f3e21ad0" category="paragraph"><block ref="0f23cadd4af19069d7687918f3e21ad0" category="inline-link-macro-rx"></block></block>
-  <block id="d1b7b3559a87769b452b33f8081d1d48" category="section-title">管理 OCI NSS 儲存資源池標籤</block>
-  <block id="1a0b3a7cd5fe5690d41ef9ddb3e30f0d" category="paragraph">現在，您可以從清單中新增、編輯和移除 OCI NSS 儲存資源池的標籤，以協助您對資源進行分類。此工作需要具有 _操作和修復_ 權限原則的憑證。</block>
   <block id="32ecc51ddff1386f0ac6df8abf13a7a2" category="inline-link-macro">了解如何管理儲存資源池標籤</block>
   <block id="2fd756cf1a07d476bf8ac3382d53f473" category="paragraph"><block ref="2fd756cf1a07d476bf8ac3382d53f473" category="inline-link-macro-rx"></block></block>
-  <block id="285aa347cdfcfef9fbe6a32ea31dc8a0" category="section-title">調整 OCI NSS 儲存資源池的 SSD 容量</block>
-  <block id="3229385b5b16476d500d55bb3f1faa29" category="paragraph">現在，當 OCI NSS 儲存資源池的 SSD 儲存容量使用量超過臨界值時，您可以手動增加其儲存容量；或者，當您不再需要該容量時，您可以減少其儲存容量以節省成本。此工作需要具有 _操作和修復_ 權限原則的憑證。</block>
-  <block id="dcbb4ab71981bd3d5731bf28b78aef20" category="inline-link-macro">了解如何調整儲存資源池容量</block>
-  <block id="8f109fb033a4cee81f43fd01b0632aad" category="paragraph"><block ref="8f109fb033a4cee81f43fd01b0632aad" category="inline-link-macro-rx"></block></block>
-  <block id="6e8ef2300071dcb26790eb7a0a5b34e0" category="section-title">OCI NSS 儲存資源池的自動 inode 管理</block>
-  <block id="e4749fd037f25272125ed70aa49f986f" category="paragraph">現在，您可以讓 Workload Factory 自動管理其 Volume 的 inode，因此您不需要手動監控。Workload Factory 每 30 分鐘掃描一次儲存資源池。自動 inode 管理會根據您設定的警告臨界值、臨界值增加值和遞增增加值，將每個 Volume 的 inode（檔案）數量增加到允許的上限。</block>
-  <block id="2237c48bb016f9ba75d5770e91ec6c4e" category="paragraph">此功能需要連結和具有 _Operations and remediation_ 權限原則的憑證。</block>
-  <block id="93c331f8f93d3d1cbb29d68c56226852" category="inline-link-macro">了解如何啟用自動 inode 管理</block>
-  <block id="d98bd023d542c45e8f32da54e35be53c" category="paragraph"><block ref="d98bd023d542c45e8f32da54e35be53c" category="inline-link-macro-rx"></block></block>
   <block id="120337e726f740d154cd27ef461cb86d" category="section-title">建立、檢視和刪除 OCI NSS Volume</block>
-  <block id="6afe7dde9c88adcd029c2beb46f9c463" category="paragraph">現在，您可以在 Workload Factory 的 Volume 總管中建立、檢視和刪除 OCI NSS Volume。建立 Volume 時，您可以選擇儲存 VM、Volume 樣式、大小和檔案存取（NFS、SMB/CIFS 或兩者兼有）或區塊存取（iSCSI），並設定儲存效率、Snapshot 原則和分層原則。您可以開啟 Volume 以檢視其詳細資料，並取得裝載命令的複本，以將 Volume 裝載到 NFS 用戶端或作為 SMB/CIFS 共用區。建立和刪除 Volume 需要具有「建立和刪除」權限原則的憑證。</block>
   <block id="2410d1e640833913d69daa0a0e025ad7" category="list-text"><block ref="2410d1e640833913d69daa0a0e025ad7" category="inline-link-macro-rx"></block></block>
   <block id="22cf60459a25b93d83f8e9ca57499ffc" category="inline-link-macro">了解如何檢視 Volume 詳情</block>
   <block id="7908f6576296fcdc3ac165a5fc859d14" category="list-text"><block ref="7908f6576296fcdc3ac165a5fc859d14" category="inline-link-macro-rx"></block></block>
@@ -771,8 +757,6 @@
   <block id="03b8c27ae1c1f7a3c7760578ce6a60ac" category="list-text"><block ref="03b8c27ae1c1f7a3c7760578ce6a60ac" category="inline-link-macro-rx"></block></block>
   <block id="6e213fdd4846d93f0ba2020096fd3c24" category="inline-link-macro">了解如何刪除 Volume</block>
   <block id="23255ff634a179e563e36f3d295a9cf7" category="list-text"><block ref="23255ff634a179e563e36f3d295a9cf7" category="inline-link-macro-rx"></block></block>
-  <block id="62057409a56a93a8da19607fa9b0cf4f" category="section-title">管理 OCI NSS Volume 設定和容量</block>
-  <block id="96e2eb3b4b5377a35140d78085fd028a" category="paragraph">現在，您可以從 Volumes explorer 管理 OCI NSS Volume 的下列設定。這些工作需要具有 _Operations and remediation_ 權限原則的憑證。</block>
   <block id="649bc9c2448b0145f24bea18e07b21c3" category="list-text">*Volume 設定*：變更工作負載、管理安裝點（交會路徑）、編輯 Volume 標籤，以及開啟或關閉儲存效率。</block>
   <block id="064046da22d41d026cd61ea7126bff46" category="list-text">*Volume 容量*：增加或減少 Volume 的已配置大小，或啟用 Volume 自動擴充，使 Volume 自動擴充到最大大小。</block>
   <block id="15c18e8871672785a51c88ae1cc6fc16" category="list-text">*Snapshot 原則*：為 Volume 指派 Snapshot 原則，或將其移除。</block>
@@ -791,10 +775,20 @@
   <block id="38d5dfe89072da5869a7f561531f8864" category="list-text"><block ref="38d5dfe89072da5869a7f561531f8864" category="inline-link-macro-rx"></block></block>
   <block id="790c1f71a8933589923f22518d11b7cb" category="inline-link-macro">了解如何管理 SMB/CIFS 共用區</block>
   <block id="cfb4781a3f5af73da7344fbbb40a431e" category="list-text"><block ref="cfb4781a3f5af73da7344fbbb40a431e" category="inline-link-macro-rx"></block></block>
-  <block id="595240e9f1d5741613bd8960c3c06ef8" category="section-title">Clone OCI NSS Volume 並分割 Clone</block>
-  <block id="0537da1ebe0bdd6ef2203a0072f6e2b6" category="paragraph">現在您可以 Clone OCI NSS Volume，建立其讀寫複本用於測試，而無需讓使用者存取正式作業資料。如果您希望 Clone 成為獨立 Volume，請將其從父 Volume 中分割。Clone 需要具有 _建立和刪除_ 權限原則的憑證。</block>
   <block id="ceafd7c746c5edef48abb63a391ea415" category="inline-link-macro">了解如何 Clone Volume</block>
   <block id="e1b48e47a9741388411ed03cd0041632" category="list-text"><block ref="e1b48e47a9741388411ed03cd0041632" category="inline-link-macro-rx"></block></block>
   <block id="4deb08b3cffe4ebe61f4cccf5139b7ec" category="inline-link-macro">了解如何分割 Clone Volume</block>
   <block id="fe68782113f57e26a59d5ca60296ec69" category="list-text"><block ref="fe68782113f57e26a59d5ca60296ec69" category="inline-link-macro-rx"></block></block>
+  <block id="16ef3e8d982a97d345cbc704a86f0416" category="section-title">儲存資源池增強功能</block>
+  <block id="0d594aa42382c8b623e621ef6db33b65" category="paragraph">現在，您可以從 Workload Factory 的資源頁面為 OCI NSS 儲存資源池建立儲存設備 VM，並在清單中新增、編輯和移除儲存資源池標籤，以便對資源進行分類。您還可以在儲存資源池使用量超過臨界值時手動增加其 SSD 儲存容量，或在不再需要該容量時減少容量以節省成本。為了避免手動監控 inode，您可以讓 Workload Factory 自動管理它們。</block>
+  <block id="92bf638247694f06b92806da3911108c" category="inline-link-macro">了解如何管理儲存資源池容量和 inode</block>
+  <block id="4ebab1c2d77137ea143a63f94f8045c8" category="list-text"><block ref="4ebab1c2d77137ea143a63f94f8045c8" category="inline-link-macro-rx"></block></block>
+  <block id="f424401b4d76d366be6ca557e2b898d9" category="paragraph">現在，您可以在 Workload Factory 的 Volumes 資源管理器中建立和刪除 OCI NSS Volume，並檢視 Volume 詳細資料。</block>
+  <block id="c85ca0179a4bc342cff164601ef2b928" category="section-title">管理 OCI NSS Volume 存取、設定和容量</block>
+  <block id="d79f2e6a9ee153f7760b3bc89043aaaa" category="paragraph">現在，您可以從 Workload Factory 的 Volumes 總管管理 OCI NSS Volumes 的下列設定。</block>
+  <block id="030e2ab7ba9d4656e491808039f7f8c7" category="list-text">*檢視裝載命令*：取得 Volume 的安裝點，以便將 Volume 裝載為 CIFS 共用區或在 NFS 用戶端上。</block>
+  <block id="d2d40d9589bc0006ef3df0199edcc583" category="section-title">資料保護增強功能</block>
+  <block id="b6567779c58d90201dc4a27329076160" category="paragraph">現在，您可以透過在 Workload Factory 中指派快照原則或 Clone Volume 來保護您的 OCI NSS Volume。</block>
+  <block id="5ac0b1132a792ee94b033cc2f5c98668" category="list-text">*Volume Clone*：Clone 一個 Volume 以建立其讀寫複本來進行測試，而不讓使用者存取正式作業資料。</block>
+  <block id="4bc34b7a81efe4e4b845c865648ac72a" category="list-text">*Clone 分割*：當您希望 Clone 成為獨立的 Volume 時，請將 Clone 的 Volume 從其父 Volume 中分割出來。</block>
 </blocks>

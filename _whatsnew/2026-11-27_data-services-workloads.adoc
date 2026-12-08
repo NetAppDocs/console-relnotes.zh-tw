@@ -75,76 +75,56 @@ OCI NetApp 儲存服務提供以下增強功能。
 
 
 
-==== 為 OCI NSS 儲存資源池建立儲存 VM
+==== 儲存資源池增強功能
 
-現在，您可以從 Workload Factory 的資源頁面為 OCI NSS 儲存資源池建立儲存 VM。輸入名稱、 `vsadmin` 使用者的密碼和根 Volume 安全樣式，也可以選擇新增標籤。如果 Workload Factory 為儲存資源池建立了唯讀 ONTAP 使用者，它也會為新的儲存 VM 建立唯讀使用者。此工作需要具有「建立和刪除」權限原則的憑證。
+現在，您可以從 Workload Factory 的資源頁面為 OCI NSS 儲存資源池建立儲存設備 VM，並在清單中新增、編輯和移除儲存資源池標籤，以便對資源進行分類。您還可以在儲存資源池使用量超過臨界值時手動增加其 SSD 儲存容量，或在不再需要該容量時減少容量以節省成本。為了避免手動監控 inode，您可以讓 Workload Factory 自動管理它們。
 
-link:https://docs.netapp.com/us-en/data-services-workloads/oci/create-storage-vm.html["了解如何建立儲存設備 VM"]
+* link:https://docs.netapp.com/us-en/data-services-workloads/oci/create-storage-vm.html["了解如何建立儲存設備 VM"]
+* link:https://docs.netapp.com/us-en/data-services-workloads/oci/manage-system-settings.html["了解如何管理儲存資源池標籤"]
+* link:https://docs.netapp.com/us-en/data-services-workloads/oci/manage-storage-pool-capacity.html["了解如何管理儲存資源池容量和 inode"]
 
-
-
-==== 管理 OCI NSS 儲存資源池標籤
-
-現在，您可以從清單中新增、編輯和移除 OCI NSS 儲存資源池的標籤，以協助您對資源進行分類。此工作需要具有 _操作和修復_ 權限原則的憑證。
-
-link:https://docs.netapp.com/us-en/data-services-workloads/oci/manage-system-settings.html["了解如何管理儲存資源池標籤"]
-
-
-
-==== 調整 OCI NSS 儲存資源池的 SSD 容量
-
-現在，當 OCI NSS 儲存資源池的 SSD 儲存容量使用量超過臨界值時，您可以手動增加其儲存容量；或者，當您不再需要該容量時，您可以減少其儲存容量以節省成本。此工作需要具有 _操作和修復_ 權限原則的憑證。
-
-link:https://docs.netapp.com/us-en/data-services-workloads/oci/manage-storage-pool-capacity.html["了解如何調整儲存資源池容量"]
-
-
-
-==== OCI NSS 儲存資源池的自動 inode 管理
-
-現在，您可以讓 Workload Factory 自動管理其 Volume 的 inode，因此您不需要手動監控。Workload Factory 每 30 分鐘掃描一次儲存資源池。自動 inode 管理會根據您設定的警告臨界值、臨界值增加值和遞增增加值，將每個 Volume 的 inode（檔案）數量增加到允許的上限。
-
-此功能需要連結和具有 _Operations and remediation_ 權限原則的憑證。
-
-link:https://docs.netapp.com/us-en/data-services-workloads/oci/manage-storage-pool-capacity.html["了解如何啟用自動 inode 管理"]
 
 
 
 ==== 建立、檢視和刪除 OCI NSS Volume
 
-現在，您可以在 Workload Factory 的 Volume 總管中建立、檢視和刪除 OCI NSS Volume。建立 Volume 時，您可以選擇儲存 VM、Volume 樣式、大小和檔案存取（NFS、SMB/CIFS 或兩者兼有）或區塊存取（iSCSI），並設定儲存效率、Snapshot 原則和分層原則。您可以開啟 Volume 以檢視其詳細資料，並取得裝載命令的複本，以將 Volume 裝載到 NFS 用戶端或作為 SMB/CIFS 共用區。建立和刪除 Volume 需要具有「建立和刪除」權限原則的憑證。
+現在，您可以在 Workload Factory 的 Volumes 資源管理器中建立和刪除 OCI NSS Volume，並檢視 Volume 詳細資料。
 
 * link:https://docs.netapp.com/us-en/data-services-workloads/oci/create-volume.html["學習如何建立 Volume"]
 * link:https://docs.netapp.com/us-en/data-services-workloads/oci/view-volume-details.html["了解如何檢視 Volume 詳情"]
-* link:https://docs.netapp.com/us-en/data-services-workloads/oci/access-data.html["了解如何檢視裝載命令"]
 * link:https://docs.netapp.com/us-en/data-services-workloads/oci/delete-volume.html["了解如何刪除 Volume"]
 
 
 
 
-==== 管理 OCI NSS Volume 設定和容量
+==== 管理 OCI NSS Volume 存取、設定和容量
 
-現在，您可以從 Volumes explorer 管理 OCI NSS Volume 的下列設定。這些工作需要具有 _Operations and remediation_ 權限原則的憑證。
+現在，您可以從 Workload Factory 的 Volumes 總管管理 OCI NSS Volumes 的下列設定。
 
 * *Volume 設定*：變更工作負載、管理安裝點（交會路徑）、編輯 Volume 標籤，以及開啟或關閉儲存效率。
 * *Volume 容量*：增加或減少 Volume 的已配置大小，或啟用 Volume 自動擴充，使 Volume 自動擴充到最大大小。
-* *Snapshot 原則*：為 Volume 指派 Snapshot 原則，或將其移除。
 * *分層原則*：變更在 SSD 儲存層和容量資源池儲存層之間移動資料的分層原則。
+* *檢視裝載命令*：取得 Volume 的安裝點，以便將 Volume 裝載為 CIFS 共用區或在 NFS 用戶端上。
 * *NFS 匯出原則*：控制哪些 NFS 用戶端可以存取 Volume 以及它們擁有哪些存取權限。
 * *SMB/CIFS 共用區*：建立、變更和刪除 SMB/CIFS 共用區，並控制哪些使用者和群組可以存取它們。
 * link:https://docs.netapp.com/us-en/data-services-workloads/oci/manage-volume-settings.html["了解如何管理 Volume 設定"]
 * link:https://docs.netapp.com/us-en/data-services-workloads/oci/manage-volume-capacity.html["了解如何管理 Volume 容量"]
-* link:https://docs.netapp.com/us-en/data-services-workloads/oci/manage-snapshot-policy.html["了解如何指派 Snapshot 原則"]
 * link:https://docs.netapp.com/us-en/data-services-workloads/oci/change-tiering-policy.html["了解如何更改分層原則"]
+* link:https://docs.netapp.com/us-en/data-services-workloads/oci/access-data.html["了解如何檢視裝載命令"]
 * link:https://docs.netapp.com/us-en/data-services-workloads/oci/manage-nfs-export-policy.html["了解如何管理 NFS 匯出原則"]
 * link:https://docs.netapp.com/us-en/data-services-workloads/oci/manage-cifs-share.html["了解如何管理 SMB/CIFS 共用區"]
 
 
 
 
-==== Clone OCI NSS Volume 並分割 Clone
+==== 資料保護增強功能
 
-現在您可以 Clone OCI NSS Volume，建立其讀寫複本用於測試，而無需讓使用者存取正式作業資料。如果您希望 Clone 成為獨立 Volume，請將其從父 Volume 中分割。Clone 需要具有 _建立和刪除_ 權限原則的憑證。
+現在，您可以透過在 Workload Factory 中指派快照原則或 Clone Volume 來保護您的 OCI NSS Volume。
 
+* *Snapshot 原則*：為 Volume 指派 Snapshot 原則，或將其移除。
+* *Volume Clone*：Clone 一個 Volume 以建立其讀寫複本來進行測試，而不讓使用者存取正式作業資料。
+* *Clone 分割*：當您希望 Clone 成為獨立的 Volume 時，請將 Clone 的 Volume 從其父 Volume 中分割出來。
+* link:https://docs.netapp.com/us-en/data-services-workloads/oci/manage-snapshot-policy.html["了解如何指派 Snapshot 原則"]
 * link:https://docs.netapp.com/us-en/data-services-workloads/oci/clone-volume.html["了解如何 Clone Volume"]
 * link:https://docs.netapp.com/us-en/data-services-workloads/oci/split-cloned-volume.html["了解如何分割 Clone Volume"]
 
