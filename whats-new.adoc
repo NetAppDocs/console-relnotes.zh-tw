@@ -237,6 +237,7 @@ OCI NetApp 儲存服務提供以下增強功能。
 * link:https://docs.netapp.com/us-en/data-services-workloads/oci/manage-snapshot-policy.html["Snapshot 原則"]：為 Volume 指派快照原則，或將其移除。
 * link:https://docs.netapp.com/us-en/data-services-workloads/oci/clone-volume.html["Volume Clone"]：Clone Volume 以建立其讀寫複本進行測試，而不讓使用者存取正式作業資料。
 * link:https://docs.netapp.com/us-en/data-services-workloads/oci/split-cloned-volume.html["Clone 分割"]：當您想要讓 Clone 成為獨立的 Volume 時，請將 Clone Volume 從其父 Volume 分割出來。
+* link:https://docs.netapp.com/us-en/data-services-workloads/oci/ransomware-protection.html["勒索軟體防護"]：啟用 NetApp 人工智慧自主勒索軟體防護 (ARP/AI)，以偵測異常 Volume 活動、驗證可疑攻擊，並從快照中恢復資料。
 
 
 

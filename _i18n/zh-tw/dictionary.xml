@@ -782,4 +782,6 @@
   <block id="ca360bf819aa6ed4af4c828124853b6b" category="list-text"><block ref="077823e964ad25bac0ad2209b8ceb829" category="inline-link-macro-rx"></block>：Clone Volume 以建立其讀寫複本進行測試，而不讓使用者存取正式作業資料。</block>
   <block id="c156cd3e836626a070577265a3143d9c" category="inline-link-macro">Clone 分割</block>
   <block id="05bf36e92fdeb03e6664a26a81dbf95c" category="list-text"><block ref="371648013359928572d2f76c016eb17e" category="inline-link-macro-rx"></block>：當您想要讓 Clone 成為獨立的 Volume 時，請將 Clone Volume 從其父 Volume 分割出來。</block>
+  <block id="7478f8f98c41fc2f5747e6f31892fe6f" category="inline-link-macro">勒索軟體防護</block>
+  <block id="dd393c5a668acc2e0f5ceb47f158aaeb" category="list-text"><block ref="bf36052d0f58114f977a3ac0188ece24" category="inline-link-macro-rx"></block>：啟用 NetApp 人工智慧自主勒索軟體防護 (ARP/AI)，以偵測異常 Volume 活動、驗證可疑攻擊，並從快照中恢復資料。</block>
 </blocks>
