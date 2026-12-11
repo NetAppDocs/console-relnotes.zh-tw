@@ -172,7 +172,7 @@ link:https://docs.netapp.com/us-en/data-services-workloads/fsx-storage/configura
 
 ==== Google Cloud NetApp Volumes 功能增強
 
-這些改進支援建立 Volume。
+Workload Factory 現在包含以下增強功能，以支援建立磁碟區。
 
 
 
